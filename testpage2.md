@@ -173,7 +173,8 @@ cd Signal-Android
 #
 # ... 创建一个文件 /work/Signal-Android/local.properties ，让其指明到达sdk这个子目录的路径
 # 这个目录就是您刚才解压时获得的目录
-# sdk.dir=<path-to-your>/sdk，其中<path-to-your>是到达您的sdk的路径。
+# sdk.dir=<path-to-your>/sdk
+# 其中，<path-to-your>是到达您的sdk的路径。
 
 # 再次构建
 ./gradlew build
@@ -181,7 +182,8 @@ cd Signal-Android
 # 当您看到了 "Could not find com.android.support:support-v"（无法找到 com.android.support:support-v）... 时， 
 # ... 这说明，您还忘记了安装支持库；
 # 参见 http://developer.android.com/tools/support-library/setup.html，其中介绍了安装那个库的多种方法， 
-# 例如，您可以运行 "<path-to-your>/sdk/tools/android sdk"，其中<path-to-your>是到达您的sdk的路径。
+# 例如，您可以运行 "<path-to-your>/sdk/tools/android sdk"
+# 其中，<path-to-your>是到达您的sdk的路径。
 
 # 再次构建
 ./gradlew build
